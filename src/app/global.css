@@ -1,5 +1,22 @@
 @import "tailwindcss";
 
-h2{
-    font-size: 38px;
+h2 {
+  font-size: 38px;
+}
+
+.navLink {
+  padding: 10px;
+  text-decoration: underline;
+  font-size: 18px;
+  font-weight: 600;
+  color: blueviolet;
+  cursor: pointer;
+}
+.activeLink {
+  padding: 10px;
+  text-decoration: underline;
+  font-size: 18px;
+  font-weight: 600;
+  color: red;
+  cursor: pointer;
 }

@@ -20,3 +20,37 @@ h2 {
   color: red;
   cursor: pointer;
 }
+
+.btn {
+  padding: 5px 10px;
+  background-color: cadetblue;
+  color: white;
+  border-radius: 5px;
+}
+.btn:hover {
+  background-color: cornflowerblue;
+}
+
+/* animation */
+@keyframes typing {
+  0%,
+  10% {
+    width: 0;
+  }
+  70%,
+  100% {
+    width: 10ch;
+  }
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+/* • font-mono: Czcionka o stałej szerokości znaków (np. Courier). Jest kluczowa, ponieważ każda litera ma identyczną szerokość, co pozwala precyzyjnie obliczyć ruch kursora.
+• w-[10ch]: Jednostka ch to szerokość jednego znaku (zera) w danej czcionce. Słowo Loading... ma dokładnie 10 znaków, więc kontener rozszerza się od 0 do 10ch.
+• overflow-hidden i whitespace-nowrap: Ukrywają tekst, który jeszcze nie "zmieścił się" w rozszerzającym się pudełku, i pilnują, by napis nie zawinął się do nowej linii.
+• steps(10): Zamiast płynnego rozciągania tekstu, animacja przeskakuje skokowo 10 razy (raz na każdą literę).
+• border-r-4: Tworzy pionową kreskę po prawej stronie tekstu, która udaje kursor, a animacja blink sprawia, że kursor miga. */

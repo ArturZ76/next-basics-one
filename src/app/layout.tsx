@@ -1,6 +1,16 @@
 import "./global.css";
+import { Metadata } from "next";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+
+export const metadata: Metadata = {
+  title:
+  {
+    default: "Default Meta Title", //dla wszystkich stron bez title
+    template: "%s | Template", //dodaje extra do title z meta o ile nie jest określony jako absolutea
+  },
+  description: "This is example description"
+}
 
 export default function RootLayout({
   children,
